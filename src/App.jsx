@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./App.css";
-import Botao from "./Botao"; // você criará depois no PASSO 3
+import Botao from "./Botao"; 
 
 function App() {
   const [count, setCount] = useState(0);
